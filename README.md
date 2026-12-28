@@ -19,9 +19,9 @@ Peer-to-peer rentals for one campus: list an item, request dates, hand it over w
 
 <br>
 
-<a href="https://github.com/Mandy172/FriendlyFire-saturday-rush-team_13"><img src="assets/friendlyfire.png" width="100%" alt="The owner dashboard with enquiry counts, and a chat card holding four River Rafting places until the owner confirms."></a>
+<a href="https://github.com/Mandy172/adventure-booking-bot"><img src="assets/friendlyfire.png" width="100%" alt="The owner dashboard with enquiry counts, and a chat card holding four River Rafting places until the owner confirms."></a>
 
-### [Adventure Booking Bot](https://github.com/Mandy172/FriendlyFire-saturday-rush-team_13)
+### [Adventure Booking Bot](https://github.com/Mandy172/adventure-booking-bot)
 
 An AI enquiry desk for adventure operators. The model writes the reply; Python checks age, weight, group size and free places against the operator's own data. 238 automated tests.
 
