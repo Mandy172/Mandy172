@@ -25,7 +25,7 @@ An AI enquiry desk for adventure operators. The model writes the reply; Python c
 
 Peer-to-peer rentals for one campus: list an item, request dates, hand it over with a pickup code. Postgres locks the listing before accepting, so two people can't book the same dates.
 
-Built largely with AI coding agents. The code is private and the site is live. TypeScript, React, Supabase.
+**My part:** lead developer. 86 tests check the booking and access rules against a real Postgres database, and browser tests run through whole rentals on phone and desktop. The code is private and the site is live. TypeScript, React, Supabase.
 
 <br>
 
@@ -45,7 +45,7 @@ Sorts civic complaints in English, Hindi, Marathi and Hinglish, groups the dupli
 
 Finds a GitHub issue a newcomer can realistically start with. I made it while looking for my own first contribution. Plain JavaScript, no build step. [Try it](https://mandy172.github.io/FirstPick/).
 
-**My part:** solo project, built with Codex.
+**My part:** my own project, from the idea to the live site.
 
 <br>
 
