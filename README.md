@@ -5,7 +5,7 @@
   <img src="assets/hero-light.svg" width="100%" alt="Manas Dhakulkar. I build web apps that turn a messy request into a clear yes, no or next. Four tickets, one from each featured project, read Yes, No, 99 and #926.">
 </picture>
 
-Four projects to open first.
+I'm a first-year computer science student at upGrad School of Technology, ADYPU, in Pune, India. These are the four projects to open first.
 
 <br>
 
@@ -68,4 +68,4 @@ A login and signup interface with a pointer-tracked tilt, started from v0.
 
 ## Contact
 
-Open an issue on any of the projects above, and I'll see it here on GitHub.
+[LinkedIn](https://www.linkedin.com/in/manas-dhakulkar-1104a8387/)
