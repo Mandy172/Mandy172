@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-phone.svg">
   <source media="(max-width: 600px)" srcset="assets/hero-light-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Manas Dhakulkar. I build web apps that turn a messy request into a clear yes, no or next. Four tickets, one from each featured project, read Yes, No, 99 and #926.">
+  <img src="assets/hero-light.svg" width="100%" alt="Manas Dhakulkar. nonchalant about everything except the padding being 2px off. Four tickets, one from each featured project, read Yes, No, 99 and #926.">
 </picture>
 
 I'm a first-year computer science student at upGrad School of Technology, ADYPU, in Pune, India. These are the four projects to open first.
@@ -21,7 +21,7 @@ Peer-to-peer rentals for one campus: list an item, request dates, hand it over w
 
 <a href="https://github.com/Mandy172/FriendlyFire-saturday-rush-team_13"><img src="assets/friendlyfire.png" width="100%" alt="The owner dashboard with enquiry counts, and a chat card holding four River Rafting places until the owner confirms."></a>
 
-### [Bucketlistt Enquiry Desk](https://github.com/Mandy172/FriendlyFire-saturday-rush-team_13)
+### [Adventure Booking Bot](https://github.com/Mandy172/FriendlyFire-saturday-rush-team_13)
 
 An AI enquiry desk for adventure operators. The model writes the reply; Python checks age, weight, group size and free places against the operator's own data. 238 automated tests.
 
